@@ -18,7 +18,7 @@ const PIXEL = {
 };
 const sakuraUri = b64('cutouts/sakura-branch.png');
 
-const ENTER = '@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}.in{animation:in .9s cubic-bezier(.2,.7,.2,1) both}';
+const ENTER = '@keyframes in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}.in{animation:in .5s cubic-bezier(.2,.7,.2,1) both}';
 const enter = (delay, inner) => `<g class="in" style="animation-delay:${delay}s">${inner}</g>`;
 const RIPPLE = '@keyframes rp{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.76)}}.rp{transform-box:fill-box;transform-origin:center;animation:rp 5s ease-in-out infinite}';
 const ripples = (t, cx, y, widths, colorOverride = null, opOverride = null) => widths.map((w, i) =>
@@ -459,25 +459,25 @@ function renderHero(themeName, asleep, narrow = false) {
     `<style>${css}</style>`,
     defs,
     `<clipPath id="above"><rect x="0" y="0" width="${W}" height="${horizon}"/></clipPath>`,
-    enter(0.85, skyScene),
-    enter(0.75, sakuraBranch(W, narrow, isDark)),
-    enter(0.65, auras),
+    enter(0.15, skyScene),
+    enter(0.1, sakuraBranch(W, narrow, isDark)),
+    enter(0.12, auras),
     `<g clip-path="url(#above)">${motes}</g>`,
     `<g clip-path="url(#above)">${winterSnow(t, isDark, { x0: narrow ? 0 : 340, x1: W, y0: 0, count: narrow ? 8 : 13 })}</g>`,
     `<g class="hz">${hairline(t, pad, horizon, W - pad * 2)}</g>`,
     `<rect class="gl" x="0" y="${horizon - 0.5}" width="90" height="2" fill="url(#glint)"/>`,
-    enter(1.1,
+    enter(0.28,
       ripples(t, kitX + kitW / 2, horizon + 9, narrow ? [44, 26] : [56, 36, 18]) +
       ripples(t, girlX + girlW / 2, horizon + 9, narrow ? [96, 62, 34] : [126, 86, 48, 22]) +
       ripples(t, isDark ? moonX : sunX, horizon + 9, isDark ? [38, 22, 10] : [44, 24], isDark ? '#c6dcff' : null, isDark ? [0.46, 0.28, 0.14] : null)
     ),
-    enter(0.7, compSvg + staffGlints),
-    enter(1.2, mottoEl),
-    enter(1.5,
+    enter(0.16, compSvg + staffGlints),
+    enter(0.18, mottoEl),
+    enter(0.32,
       `<text x="${pad}" y="${mottoY + 30}" font-size="${narrow ? 14 : 16}" fill="${t.sub}">${esc(subText)}</text>`
     ),
     // Whisper-quiet live IST sleep/wake status dot below the left hairline edge
-    enter(1.6,
+    enter(0.42,
       `<g class="tw" style="animation-duration:3.8s">` +
       `<circle cx="${pad + 4}" cy="${horizon + 18}" r="2.6" fill="${asleep ? '#b993ff' : '#6ee7b7'}"/>` +
       `</g>` +
