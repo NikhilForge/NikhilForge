@@ -481,7 +481,7 @@ function renderHero(themeName, asleep, narrow = false) {
       `<g class="tw" style="animation-duration:3.8s">` +
       `<circle cx="${pad + 4}" cy="${horizon + 18}" r="2.6" fill="${asleep ? '#b993ff' : '#6ee7b7'}"/>` +
       `</g>` +
-      `<text x="${pad + 12}" y="${horizon + 21.5}" font-size="10.5" font-style="italic" letter-spacing="0.06em" fill="${t.muted}">${asleep ? 'asleep · IST' : 'awake · IST'}</text>`
+      `<text x="${pad + 13}" y="${horizon + 22}" font-size="${narrow ? 12.5 : 10.5}" font-style="italic" letter-spacing="0.06em" fill="${t.muted}">${asleep ? 'asleep · IST' : 'awake · IST'}</text>`
     ),
   ];
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(`${mottoText} ${subText}`)}" font-family="${esc(SERIF)}">${body.join('')}</svg>\n`;
