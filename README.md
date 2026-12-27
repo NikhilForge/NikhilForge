@@ -1,10 +1,10 @@
 <div align="center">
 
 <picture>
-  <source media="(max-width: 720px)" srcset="./assets/portrait-narrow.svg?v=4">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/portrait-dark.svg?v=4">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/portrait-light.svg?v=4">
-  <img alt="I'm Nikhil — Full-stack developer" src="./assets/portrait-dark.svg?v=4" width="900">
+  <source media="(max-width: 720px)" srcset="./assets/portrait-narrow.svg?v=5">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/portrait-dark.svg?v=5">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/portrait-light.svg?v=5">
+  <img alt="I'm Nikhil — Full-stack developer" src="./assets/portrait-dark.svg?v=5" width="900">
 </picture>
 
 <picture>
