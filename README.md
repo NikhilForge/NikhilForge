@@ -1,62 +1,153 @@
-<img align="left" src="character_spin.gif" width="280" alt="Spinning character with a sword"/>
+<div align="center">
 
-<img src="intro.svg" width="540" alt="Hey, I'm Nikhil - Full-Stack Developer and B.Tech IT student"/>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/portrait-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/portrait-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/portrait-light.svg">
+  <img alt="I'm Nikhil — Full-stack developer" src="./assets/portrait-dark.svg" width="900">
+</picture>
 
-<a href="https://www.linkedin.com/in/nikhil-sajan-350795336/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:nikhilsajann@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<br clear="all"/>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/hero-narrow-v8.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark-live.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light-live.svg">
+  <img alt="Rukia and Hollow hero banner" src="./assets/hero-dark-live.svg" width="900">
+</picture>
 
-## Tech stack
+</div>
 
-**Languages** &nbsp;
-![Python](https://img.shields.io/badge/Python-21262d?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-21262d?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-21262d?style=flat-square&logo=javascript&logoColor=white)
+I build AI assistants and full-stack apps, mostly in Python and TypeScript. I’m open to internships and open-source collaboration.
 
-**Frontend** &nbsp;
-![React](https://img.shields.io/badge/React-21262d?style=flat-square&logo=react&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-21262d?style=flat-square&logo=tailwindcss&logoColor=white)
+[GitHub](https://github.com/NikhilForge) · [LinkedIn](https://www.linkedin.com/in/nikhil-sajan-350795336/) · [Email](mailto:nikhilsajann@gmail.com)
 
-**Backend** &nbsp;
-![Node.js](https://img.shields.io/badge/Node.js-21262d?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-21262d?style=flat-square&logo=express&logoColor=white)
-![tRPC](https://img.shields.io/badge/tRPC-21262d?style=flat-square&logo=trpc&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-21262d?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-21262d?style=flat-square&logo=flask&logoColor=white)
+<div align="center">
 
-**Databases** &nbsp;
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-21262d?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-21262d?style=flat-square&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-21262d?style=flat-square&logo=supabase&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-21262d?style=flat-square&logo=sqlite&logoColor=white)
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/label-works-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/label-works-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/label-works-light.svg">
+  <img alt="Projects" src="./assets/label-works-dark.svg" width="900">
+</picture>
 
-**ML & AI** &nbsp;
-![scikit-learn](https://img.shields.io/badge/scikit--learn-21262d?style=flat-square&logo=scikitlearn&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-21262d?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-21262d?style=flat-square&logo=numpy&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-21262d?style=flat-square&logo=googlegemini&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-21262d?style=flat-square&logoColor=white)
+<a href="https://github.com/NikhilForge/Jarvis-Enhanced">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/work-jarvis-enhanced-narrow.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/work-jarvis-enhanced-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/work-jarvis-enhanced-light.svg">
+    <img alt="Jarvis Enhanced" src="./assets/work-jarvis-enhanced-dark.svg" width="900">
+  </picture>
+</a>
 
-**Tools** &nbsp;
-![Git](https://img.shields.io/badge/Git-21262d?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-21262d?style=flat-square&logo=githubactions&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-21262d?style=flat-square&logo=playwright&logoColor=white)
+<a href="https://github.com/NikhilForge/waterway">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/work-waterway-narrow.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/work-waterway-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/work-waterway-light.svg">
+    <img alt="Waterway" src="./assets/work-waterway-dark.svg" width="900">
+  </picture>
+</a>
 
-## Featured builds
+<a href="https://github.com/NikhilForge/rukiadiscordbot">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/work-rukia-narrow.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/work-rukia-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/work-rukia-light.svg">
+    <img alt="Rukia" src="./assets/work-rukia-dark.svg" width="900">
+  </picture>
+</a>
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**Waterway**](https://github.com/NikhilForge/waterway) | Full-stack logistics planner for smart waterway routing and fleet coordination, with an AI agent and chatbot | React, TypeScript, Express, tRPC, Gemini |
-| [**Rukia**](https://github.com/NikhilForge/rukiadiscordbot) | AI Discord assistant with web search, image input, persistent memory and automatic fallback across AI providers | Python, Supabase, Groq, Gemini |
-| [**Jarvis Enhanced**](https://github.com/NikhilForge/Jarvis-Enhanced) | Always-on Windows voice assistant with local wake word, speech recognition and TTS, Gemini tool-calling, browser and desktop automation, speaker verification and a real-time 3D HUD. Enhanced fork of [psycoks/Jarvis](https://github.com/psycoks/Jarvis) | Python, Gemini, Whisper, FastAPI, Three.js, Playwright |
-| [**House Price Predictor**](https://github.com/NikhilForge/AI-House-Price-Recommendation-System) | Machine learning house price predictor served through a FastAPI backend, with a web form generated dynamically from the model's features | Python, scikit-learn, FastAPI, JavaScript |
-| [**Just Box**](https://github.com/NikhilForge/boxing-game) | Motion-controlled boxing rhythm game that tracks your punches through the camera, playable in the browser | JavaScript, MediaPipe, Web Audio API |
-| [**Campus Lib**](https://github.com/NikhilForge/campus-lib) | Library management system with student and admin portals, borrowing workflow and recommendations | HTML, CSS, JavaScript, MongoDB |
+<a href="https://github.com/NikhilForge/boxing-game">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/work-just-box-narrow.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/work-just-box-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/work-just-box-light.svg">
+    <img alt="Just Box" src="./assets/work-just-box-dark.svg" width="900">
+  </picture>
+</a>
 
-## Open source contributions
+<a href="https://github.com/NikhilForge/AI-House-Price-Recommendation-System">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/work-house-price-predictor-narrow.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/work-house-price-predictor-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/work-house-price-predictor-light.svg">
+    <img alt="House Price Predictor" src="./assets/work-house-price-predictor-dark.svg" width="900">
+  </picture>
+</a>
 
-<!-- OSS:START -->
-_Merged contributions will appear here automatically._
-<!-- OSS:END -->
+<a href="https://github.com/NikhilForge/campus-lib">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/work-campus-lib-narrow.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/work-campus-lib-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/work-campus-lib-light.svg">
+    <img alt="Campus Lib" src="./assets/work-campus-lib-dark.svg" width="900">
+  </picture>
+</a>
 
-[View all merged pull requests →](https://github.com/search?q=author%3ANikhilForge+type%3Apr+is%3Amerged+-user%3ANikhilForge&type=pullrequests)
+</div>
+
+### Tech stack
+
+<div align="center">
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/stack-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+  <img alt="Tech stack" src="./assets/stack-dark.svg" width="900">
+</picture>
+
+</div>
+
+### Open source contributions
+
+<div align="center">
+
+<a href="https://github.com/ONEARMY/community-platform/pull/5151">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/contrib-onearmy-5151-narrow.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-onearmy-5151-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-onearmy-5151-light.svg">
+    <img alt="ONEARMY/community-platform PR #5151" src="./assets/contrib-onearmy-5151-dark.svg" width="900">
+  </picture>
+</a>
+
+<a href="https://github.com/Jatinprajapati7869/wordtide/pull/236">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/contrib-wordtide-236-narrow.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-wordtide-236-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-wordtide-236-light.svg">
+    <img alt="Jatinprajapati7869/wordtide PR #236" src="./assets/contrib-wordtide-236-dark.svg" width="900">
+  </picture>
+</a>
+
+<a href="https://github.com/Ahmed-Manai/company-highlighter-browser-extension/pull/5">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/contrib-company-highlighter-5-narrow.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-company-highlighter-5-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-company-highlighter-5-light.svg">
+    <img alt="Ahmed-Manai/company-highlighter-browser-extension PR #5" src="./assets/contrib-company-highlighter-5-dark.svg" width="900">
+  </picture>
+</a>
+
+</div>
+
+<p>
+  <a href="https://github.com/search?q=author%3ANikhilForge+type%3Apr+is%3Amerged+-user%3ANikhilForge&type=pullrequests">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/chip--merged-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/chip--merged-light.svg">
+      <img alt="all merged PRs" src="./assets/chip--merged-dark.svg" height="28">
+    </picture>
+  </a>
+</p>
+
+<div align="center">
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/footer-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
+  <img alt="Nikhil Sajan footer" src="./assets/footer-dark.svg" width="900">
+</picture>
+
+</div>

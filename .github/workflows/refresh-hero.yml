@@ -1,0 +1,43 @@
+name: Refresh Hero Sleep/Wake State
+
+on:
+  schedule:
+    # 12:00 AM IST (18:30 UTC) -> Sleeping mode (eyes closed + Zs)
+    - cron: "30 18 * * *"
+    # 7:00 AM IST (01:30 UTC) -> Awake mode (open eyes + blinking)
+    - cron: "30 1 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "cutouts/**"
+      - ".github/workflows/refresh-hero.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-hero
+  cancel-in-progress: false
+
+jobs:
+  refresh-hero:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Render hero SVGs for current IST hour
+        run: node scripts/render-hero-v8.mjs
+
+      - name: Commit updated hero SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/hero-dark-live.svg assets/hero-light-live.svg assets/hero-narrow-v8.svg
+          git diff --cached --quiet || git commit -m "chore: update hero sleep/wake state"
+          git push
